@@ -1,5 +1,6 @@
 #!/bin/sh
 
+cd /app/backend  
 python manage.py migrate
 
 
