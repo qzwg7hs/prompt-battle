@@ -11,7 +11,33 @@ IDEAS = [
     "a library floating in space",
     "a futuristic samurai",
     "an enchanted forest at dusk",
+    "a giant whale swimming through the sky",
+    "a castle built on the back of a turtle",
+    "a post-apocalyptic market at sunrise",
+    "a city powered by glowing crystals",
+    "a knight made of shattered glass",
+    "a cat exploring an alien planet",
+    "a phoenix reborn from digital flames",
+    "a tree with stars instead of leaves",
+    "a train traveling across the ocean surface",
+    "a ghost ship sailing through the clouds",
+    "a warrior standing on a frozen volcano",
+    "an astronaut discovering an underwater world",
+    "a forgotten temple floating in the desert sky",
+    "a neon samurai riding a motorcycle",
+    "a peaceful village inside a giant mushroom",
+    "a cyberpunk fox in the rain",
+    "a time traveler lost in a medieval city",
+    "a mechanical garden blooming at midnight",
+    "a portal opening in the middle of a storm",
+    "a lighthouse guiding spaceships through fog",
+    "a carnival in a parallel dimension",
+    "a dream collapsing into pixels",
+    "a mirror reflecting a different reality",
+    "a magician dueling with shadows",
+    "a child holding a universe in a jar",
 ]
+
 
 PROMPT_SECONDS = 45
 VOTE_SECONDS = 45
@@ -200,7 +226,7 @@ class RoomConsumer(AsyncWebsocketConsumer):
                     },
                 },
             )
-
+            await asyncio.sleep(7)
         await self.set_room_started(False)
         await self.channel_layer.group_send(
             self.room_group_name,
@@ -211,6 +237,7 @@ class RoomConsumer(AsyncWebsocketConsumer):
             },
         )
         await self.cleanup_rounds()
+        
     @sync_to_async
     def cleanup_rounds(self):
         from .models import Round
