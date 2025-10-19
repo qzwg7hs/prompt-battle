@@ -25,10 +25,10 @@ services:
             - 8000     
         environment:
             DEBUG: "True"
+        
         volumes:
-          volumes:
-            # ✅ persist SQLite DB file
-            - sqlite_data:/app/db
+          # ✅ persist SQLite DB file
+          - sqlite_data:/app/db
     frontend:
         restart: on-failure
         container_name: main-frontend
