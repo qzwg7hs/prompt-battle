@@ -20,7 +20,7 @@ services:
         build:
             context: .
             dockerfile: ./docker/backend/Dockerfile
-        entrypoint: /app/docker/backend/server-entrypoint.sh
+        entrypoint: /app/docker/backend/entrypoint.sh
         expose:
             - 8000     
         environment:
