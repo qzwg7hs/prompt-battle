@@ -4,7 +4,7 @@ RUN mkdir -p /app/frontend/
 
 WORKDIR /app/frontend
 
-COPY ./frontend/ .
+COPY ./prompt-battle/ .
 
 # RUN npm init -y
 
