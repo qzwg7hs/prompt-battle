@@ -20,4 +20,4 @@ ADD ./promptbattle /app/backend
 ADD ./docker /app/docker
 
 
-RUN chmod +x /app/docker/backend/server-entrypoint.sh
+RUN chmod +x /app/docker/backend/entrypoint.sh
