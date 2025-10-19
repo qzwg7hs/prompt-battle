@@ -16,7 +16,7 @@ RUN pip install --upgrade pip
 ADD ./requirements.txt /app/
 RUN pip install -r requirements.txt
 
-ADD ./sparrow /app/backend
+ADD ./promptbattle /app/backend
 ADD ./docker /app/docker
 
 
