@@ -1,0 +1,46 @@
+version: '2'
+
+services:
+    nginx:
+        restart: always
+        image: nginx:1.23-alpine
+        deploy:
+            endpoint_mode: dnsrr 
+        ports:
+            - 80:80
+            - 443:443
+        volumes:
+            - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf
+    server:
+        deploy:
+            resources:
+                limits:
+                    memory: 1500MiB
+        restart: unless-stopped
+        build:
+            context: .
+            dockerfile: ./docker/backend/Dockerfile
+        entrypoint: /app/docker/backend/server-entrypoint.sh
+        expose:
+            - 8000     
+        environment:
+            DEBUG: "True"
+    frontend:
+        restart: on-failure
+        container_name: main-frontend
+        build:
+            context: .
+            dockerfile: docker/frontend/Dockerfile
+        volumes:
+            - node_modules:/app/frontend/node_modules
+
+        expose:
+            - 3000
+        depends_on:
+            - server
+    
+
+    
+    
+  
+    node_modules: {}

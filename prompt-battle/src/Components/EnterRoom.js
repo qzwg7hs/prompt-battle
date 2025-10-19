@@ -28,7 +28,7 @@ function EnterRoom() {
 
     // OPTIONAL: Check room existence via backend if needed
     try {
-      const resp = await fetch(`http://127.0.0.1:8000/rooms/check/${roomId}/`);
+      const resp = await fetch(`http://127.0.0.1:8000/api/rooms/check/${roomId}/`);
       if (resp.ok) {
         setRoomExists(true);
       } else {
@@ -55,7 +55,7 @@ function EnterRoom() {
 
     setLoading(true);
     try {
-      const resp = await fetch("http://127.0.0.1:8000/rooms/join/", {
+      const resp = await fetch("http://127.0.0.1:8000/api/rooms/join/", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
