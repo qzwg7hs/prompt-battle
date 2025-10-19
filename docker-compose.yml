@@ -48,5 +48,5 @@ services:
     
   
 volumes:
-  node_modules: {}
-  sqlite_data: {}
+  - node_modules: {}
+  - sqlite_data: {}
