@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #e8eaf6;
+}
+
+.app-container {
+  max-width: 800px;
+  margin: 32px auto;
+  padding: 32px;
+  background: white;
+  box-shadow: 0 4px 16px rgba(63,81,181,0.1);
+  border-radius: 16px;
+}
+
+h1 {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+}
+
+.button-bar button {
+  box-shadow: 0 2px 8px rgba(63,81,181,0.09);
+  font-size: 1.1em;
+}
+
+h2, h3, th {
+  color: #3f51b5;
+  margin-bottom: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+th, td {
+  border: none;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+th {
+  background: #c5cae9;
+  color: #303f9f;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background: #f3f4fa;
+}
+
+input[type="text"] {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #c5cae9;
+  font-size: 1em;
+  margin-right: 8px;
+  transition: border 0.2s;
+}
+
+input[type="text"]:focus {
+  border: 1.5px solid #3f51b5;
+  outline: none;
+}
+
+button {
+  background: #3f51b5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  margin-top: 10px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #303f9f;
+}
+
+.BattleRoom-theme {
+  font-size: 1.35em;
+  font-weight: bold;
+  color: #303f9f;
+  margin-bottom: 1em;
+}
+
+.prompt-display {
+  padding: 12px;
+  background: #e8eaf6;
+  border-radius: 8px;
+  color: #303f9f;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 6px rgba(63,81,181,0.08);
+}
